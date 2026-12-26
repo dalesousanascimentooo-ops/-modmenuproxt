@@ -1,6 +1,6 @@
 #include "common.h"
 
-DodgeVec computeDodge(Vec2 myPos, Vec2 projPos, Vec2 projVel, float radius) {
+Vec2 computeDodge(Vec2 myPos, Vec2 projPos, Vec2 projVel, float radius) {
     if (!gDodge) return {0.0f, 0.0f};
 
     float dx = myPos.x - projPos.x;
@@ -14,6 +14,7 @@ DodgeVec computeDodge(Vec2 myPos, Vec2 projPos, Vec2 projVel, float radius) {
 
     float nx = projVel.x / len;
     float ny = projVel.y / len;
+
     float cross = nx * dy - ny * dx;
     float side = (cross > 0.0f) ? 1.0f : -1.0f;
 
