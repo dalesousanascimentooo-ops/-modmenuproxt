@@ -3,8 +3,6 @@ project("proxtmenu")
 
 add_library(proxtmenu SHARED
         proxtmenu.cpp
-        common.h
-        offsets.h
         aimbot.cpp
         dodge.cpp
         fps.cpp
